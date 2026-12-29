@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sao-blue: #00bfff;
+  --sao-light: #e0f7fa;
+  --glass-border: rgba(255, 255, 255, 0.4);
+}
+
+body {
+  /* Fondo base por si la imagen tarda en cargar, un azul muy claro */
+  background-color: #87CEEB; 
+  color: #ffffff;
+  margin: 0;
+  overflow-x: hidden;
+  font-family: 'Nunito', sans-serif; /* Fuente súper legible y amigable (anime style) */
+}
+
+/* --- ESTILO CRISTAL PREMIUM (Light Glassmorphism) --- */
+/* Esto es lo que hará que se lea el texto SIN oscurecer tu fondo */
+.glass-panel {
+  background: rgba(15, 25, 40, 0.25); /* Un tono azul oscuro hiper transparente */
+  backdrop-filter: blur(16px); /* Difuminado fuerte para contraste */
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border); /* Borde blanquito */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2), inset 0 0 20px rgba(255,255,255,0.1);
+  border-radius: 24px;
+}
+
+/* --- FUENTES --- */
+.font-sao { font-family: 'Rajdhani', sans-serif; }
+.font-mono { font-family: 'Space Mono', monospace; }
+
+/* Scrollbar estética */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.1); }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.5); border-radius: 10px; }

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "00",
+    "title": "INVERSIONES THOMAS",
+    "description": "Plataforma de gestión financiera e inversiones. Arquitectura Full-Stack con manipulación de datos estáticos y edición de UI dinámica.",
+    "tech": ["Python", "TypeScript", "React", "Azure App Service"],
+    "link": "https://portal-de-finanzas-thomas-d8frdfa8f7hvdhff.westus3-01.azurewebsites.net/",
+    "featured": true
+  },
+  {
+    "id": "01",
+    "title": "GERICARE: FULL-STACK HEALTH SYSTEM",
+    "description": "El núcleo de mi trabajo backend. Gestión geriátrica de alta complejidad con arquitectura escalable en Azure y seguridad de datos nivel enterprise.",
+    "tech": ["React", "Azure", "Node.js", "SQL Server", "Architecture"],
+    "link": "https://gericare-web-2026-beh2e0ajecf3h4a4.westus3-01.azurewebsites.net/",
+    "featured": true
+  },
+  {
+    "id": "02",
+    "title": "BAD APPLE: MULTI-SOURCE ENGINE",
+    "description": "Sincronización multimedia de alto rendimiento. Integración de audio-video para Mambo, Miku y Teto con optimización de frames.",
+    "tech": ["Canvas API", "AudioContext", "JavaScript", "Optimization", "Angular"],
+    "link": "https://agreeable-forest-05ea7770f.2.azurestaticapps.net",
+    "featured": false
+  },
+  {
+    "id": "03",
+    "title": "BAD APPLE: CLOUD INFRASTRUCTURE",
+    "description": "El motor detrás del caos. Servidor de alta disponibilidad en Azure para el despliegue de microservicios multimedia.",
+    "tech": ["Azure App Service", "Python", "API Rest", "DevOps"],
+    "link": "https://bad-apple-server-thomas-ahdrddfnazf8gqg0.eastus2-01.azurewebsites.net/",
+    "featured": false
+  },
+  {
+    "id": "04",
+    "title": "HARUI: EXPERIMENTAL UI",
+    "description": "Laboratorio de interfaces reactivas. Explorando los límites de Framer Motion y la experiencia de usuario inmersiva.",
+    "tech": ["Framer Motion", "IA", "Design Systems"],
+    "link": "https://calm-flower-0e1609b0f.4.azurestaticapps.net",
+    "featured": false
+  },
+  {
+    "id": "05",
+    "title": "AFECTIVAMENTE",
+    "description": "Plataforma de bienestar mental. Análisis de datos aplicado a la salud psicológica con interfaces humanas.",
+    "tech": ["Data Analytics", "React", "UX Research"],
+    "link": "https://afectivamente.gt.tc/",
+    "featured": false
+  },
+  {
+    "id": "06",
+    "title": "Grupo un de la unal(sub-susumiya)",
+    "description": "Modelado matemático y probabilístico. El rigor científico de la Universidad Nacional aplicado al software.",
+    "tech": ["Python", "front super detallado", "Statistics", "Machine Learning"],
+    "link": "https://calm-flower-0e1609b0f.4.azurestaticapps.net/profile/UnGroupPage",
+    "featured": false
+  },
+  {
+    "id": "07",
+    "title": "Hercules una web (for: Danna)",
+    "description": "página hecha para una amiga y su mamá de gestión de comercio creo :v.",
+    "tech": ["python", "front", "responsive"],
+    "link": "https://lemon-ocean-0f749e70f.4.azurestaticapps.net",
+    "featured": false
+  },
+  {
+    "id": "08",
+    "title": "INMOBILIARIA ANZOLA — MÓNICA",
+    "description": "Plataforma inmobiliaria personal de Mónica Anzola. Gestión de propiedades, búsqueda avanzada e integración con PostgreSQL y APIs REST.",
+    "tech": ["React", "Python", "PostgreSQL", "Azure Static Apps"],
+    "link": "https://nice-desert-0564dc70f.1.azurestaticapps.net/",
+    "featured": true
+  },
+  {
+    "id": "09",
+    "title": "INMOBILIARIA INTERNACIONAL — ESPAÑA",
+    "description": "Plataforma inmobiliaria para cliente internacional en España. Backend robusto con APIs REST, base de datos PostgreSQL y despliegue Azure.",
+    "tech": ["React", "Python", "PostgreSQL", "Azure App Service", "APIs REST"],
+    "link": "https://inmobiliaria-feb9h0hnb0fuc5cd.westus3-01.azurewebsites.net/",
+    "featured": true
+  }
+]
