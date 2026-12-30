@@ -17,18 +17,18 @@
   },
   {
     "id": "02",
-    "title": "BAD APPLE: MULTI-SOURCE ENGINE",
+    "title": "BAD APPLE: proyecto random",
     "description": "Sincronización multimedia de alto rendimiento. Integración de audio-video para Mambo, Miku y Teto con optimización de frames.",
     "tech": ["Canvas API", "AudioContext", "JavaScript", "Optimization", "Angular"],
-    "link": "https://agreeable-forest-05ea7770f.2.azurestaticapps.net",
+    "link": "https://black-ground-0dcaafd10.4.azurestaticapps.net",
     "featured": false
   },
   {
     "id": "03",
-    "title": "BAD APPLE: CLOUD INFRASTRUCTURE",
+    "title": "BAD APPLE: CLOUD INFRASTRUCTURE [backend visual] ",
     "description": "El motor detrás del caos. Servidor de alta disponibilidad en Azure para el despliegue de microservicios multimedia.",
     "tech": ["Azure App Service", "Python", "API Rest", "DevOps"],
-    "link": "https://bad-apple-server-thomas-ahdrddfnazf8gqg0.eastus2-01.azurewebsites.net/",
+    "link": "https://bad-apple-server-thomas-ckgad2btevdxa6fx.westus3-01.azurewebsites.net/",
     "featured": false
   },
   {
