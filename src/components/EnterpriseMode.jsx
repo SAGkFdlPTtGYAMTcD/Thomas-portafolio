@@ -174,7 +174,7 @@ const EnterpriseMode = () => {
             >
               <div className="relative inline-block">
                 <img
-                  src="/img.jpg"
+                  src="/foto.jpg"
                   alt="Thomas"
                   className="w-20 h-20 rounded-full object-cover border-2 border-cyan-500/40"
                   style={{ boxShadow: '0 0 28px rgba(0,191,255,0.3)' }}
